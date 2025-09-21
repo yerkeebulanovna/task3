@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Table and Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- zagalovok -->
+  <h1 id="page-title">Student Grades & Feedback Form</h1>
+
+  <!-- tablitionn -->
+  <h2>Student Grades</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Tomiris</td>
+        <td>Cultural Studies</td>
+        <td>90</td>
+      </tr>
+      <tr class="highlight-row">
+        <td>Adiya</td>
+        <td>Calculus</td>
+        <td>100</td>
+      </tr>
+      <tr>
+        <td>Sara</td>
+        <td>ICT</td>
+        <td>78</td>
+      </tr>
+      <tr>
+        <td>Diana</td>
+        <td>OOP</td>
+        <td>50</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- feedback -->
+  <h2>Feedback Form</h2>
+  <form id="feedback-form">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Your name">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com">
+
+    <label for="role">Role:</label>
+    <select id="role" name="role">
+      <option value="student">Student</option>
+      <option value="teacher">Teacher</option>
+      <option value="other">Other</option>
+    </select>
+
+    <label>Are you satisfied with our course?</label>
+    <div class="radio-group">
+      <input type="radio" id="yes" name="satisfied" value="yes">
+      <label for="yes">Yes</label>
+      <input type="radio" id="no" name="satisfied" value="no">
+      <label for="no">No</label>
+    </div>
+
+    <label for="comments">Comments:</label>
+    <textarea id="comments" name="comments" placeholder="Your feedback..."></textarea>
+
+    <button type="submit" class="btn">Submit</button>
+  </form>
+
+</body>
+</html>

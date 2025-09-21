@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e6f9e6; 
+  margin: 20px;
+}
+
+/* zagolovok */
+#page-title {
+  text-align: center;
+  color: #2e7d32; 
+  margin-bottom: 30px;
+}
+
+/* tabl. style */
+table {
+  width: 80%;
+  margin: 0 auto 40px auto;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th {
+  background-color: #4caf50; 
+  color: white;
+  padding: 10px;
+  border: 1px solid #1b5e20;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #1b5e20;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #c8e6c9; 
+}
+
+.highlight-row {
+  background-color: #a5d6a7 !important; 
+}
+
+/* form styling */
+#feedback-form {
+  width: 50%;
+  margin: 0 auto;
+  background-color: #dcedc8; 
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+#feedback-form label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+#feedback-form input,
+#feedback-form select,
+#feedback-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #81c784; 
+  box-sizing: border-box;
+}
+
+#feedback-form textarea {
+  resize: vertical;
+  height: 80px;
+}
+
+.radio-group {
+  margin-top: 5px;
+}
+
+.radio-group input {
+  width: auto;
+  margin-right: 5px;
+}
+
+.radio-group label {
+  margin-right: 15px;
+  font-weight: normal;
+}
+
+.button {
+  display: block;
+  background-color: #388e3c; 
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background-color: #1b5e20; 
+}
